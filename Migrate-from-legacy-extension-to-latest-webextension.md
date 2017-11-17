@@ -1,5 +1,5 @@
 1. backup `stickynotes.sql` file in your profile directory
-  * please refer: https://support.mozilla.org/ja/kb/profiles-where-firefox-stores-user-data
+  1. please refer: https://support.mozilla.org/ja/kb/profiles-where-firefox-stores-user-data
 2. Install previous firefox (<= 56.0) that supports legacy extension and webextension.
   * https://ftp.mozilla.org/pub/firefox/releases/
 3. Open about:debugging
