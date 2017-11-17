@@ -1,1 +1,2 @@
-Welcome to the stickynotes wiki!
+
+[[Migrate from legacy extension to latest webextension]]
