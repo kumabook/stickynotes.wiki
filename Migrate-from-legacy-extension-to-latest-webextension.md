@@ -14,3 +14,4 @@
 <img src="https://github.com/kumabook/stickynotes/wiki/progress_notification.png" width="200">
 <img src="https://github.com/kumabook/stickynotes/wiki/finish_notification.png" width="200">
 
+7. After migration, upgrade addon version and firefox versio
