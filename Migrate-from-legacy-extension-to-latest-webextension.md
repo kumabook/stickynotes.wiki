@@ -11,6 +11,6 @@
 
 6. migration started automatically. You received notification of the migration result
 
-![progress_notification](https://github.com/kumabook/stickynotes/wiki/progress_notification.png)
+<img src="https://github.com/kumabook/stickynotes/wiki/progress_notification.png" width="200">
+<img src="https://github.com/kumabook/stickynotes/wiki/finish_notification.png" width="200">
 
-![finish_notification](https://github.com/kumabook/stickynotes/wiki/finish_notification.png)
