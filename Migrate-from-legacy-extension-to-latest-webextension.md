@@ -10,3 +10,7 @@
 ![load_xpi](https://github.com/kumabook/stickynotes/wiki/load_xpi.png)
 
 6. migration started automatically. You received notification of the migration result
+
+![progress_notification](https://github.com/kumabook/stickynotes/wiki/progress_notification.png)
+
+![finish_notification](https://github.com/kumabook/stickynotes/wiki/finish_notification.png)
