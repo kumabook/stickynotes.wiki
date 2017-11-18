@@ -3,7 +3,7 @@
 2. Install previous firefox (<= 56.0) that supports legacy extension and webextension.
   - https://ftp.mozilla.org/pub/firefox/releases/
 3. Open [about:debugging](about:debugging)
-![about_debbuging](wiki/about_debugging.png)
+![about_debbuging](https://github.com/kumabook/stickynotes/wiki/about_debugging.png)
 4. Download 0.11.2 from https://github.com/kumabook/stickynotes/releases/tag/0.11.2
 5. Install the xpi
 
