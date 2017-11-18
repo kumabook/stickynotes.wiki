@@ -6,5 +6,7 @@
 ![about_debbuging](wiki/about_debugging.png)
 4. Download 0.11.2 from https://github.com/kumabook/stickynotes/releases/tag/0.11.2
 5. Install the xpi
+
 ![load_xpi](wiki/load_xpi.png)
+
 6. migration started automatically. You received notification of the migration result
